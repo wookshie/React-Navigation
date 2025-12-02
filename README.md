@@ -4,10 +4,10 @@ A React Native application demonstrating stack navigation using React Navigation
 
 ## Student Information
 
-- **Name:** [Your Full Name]
-- **Student ID:** [Your ID]
+- **Name:** Alicia Kelsey O. Reyes
+- **Student ID:** 202302060
 - **Course:** Mobile Application Development
-- **Date:** [Submission Date]
+- **Date:** December 2, 2025
 
 ## Features
 
@@ -64,15 +64,17 @@ npm run web
 
 ## Screenshots
 
-[Add screenshots of your running app here]
+Home Screen Page
+![Alt text](homeScreen.png)
+![Alt text](detailsScreen.png)
 
 ## Challenges Faced
 
-[Describe any challenges you encountered and how you resolved them]
+The challenges encountered was when the Credential Manager popped up when I am committing, thankfully, my classmate taught me on what to put in the username and password.
 
 ## Learning Outcomes
 
-[Describe what you learned from this lab activity]
+I have now learned the React Native navigation which I can apply on our final project.
 
 ## References
 
